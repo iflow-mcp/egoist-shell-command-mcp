@@ -1,5 +1,5 @@
 {
-  "name": "shell-command-mcp",
+  "name": "@iflow-mcp/shell-command-mcp",
   "description": "MCP server for running shell commands",
   "type": "module",
   "version": "0.0.1",
